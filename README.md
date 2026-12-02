@@ -4,7 +4,7 @@
 
 - 🎓 I’m a Ph.D. student in **Statistics & Data Science** at **Yale University**.
 
-- 📊 My interests are in **statistical theory**, **numerical methods**, and **low latency**.
+- 📊 My interests are in **numerical methods** and **low latency**.
 
 - 🔴 I support Manchester United.
 
